@@ -12,3 +12,5 @@ Joint Command & Control Symbology, http://everyspec.com/MIL-STD/MIL-STD-2000-299
 
 International Civil Aviation Organization (ICAO) Annex 4 - Aeronautical Charts, https://store.icao.int/en/annexes/annex-4
 
+Geoscience Australia Topographic Data and Map Specifications - Annex S for Symbol Dictionary, https://www.ga.gov.au/mapspecs/topographic/v6/useofspecifications.html 
+
