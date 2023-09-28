@@ -14,3 +14,5 @@ International Civil Aviation Organization (ICAO) Annex 4 - Aeronautical Charts, 
 
 Geoscience Australia Topographic Data and Map Specifications - Annex S for Symbol Dictionary, https://www.ga.gov.au/mapspecs/topographic/v6/useofspecifications.html 
 
+Canadian Chart 1 Symbols, https://www.charts.gc.ca/publications/chart1-carte1/index-eng.html
+
