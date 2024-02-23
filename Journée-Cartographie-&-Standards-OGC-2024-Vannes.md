@@ -38,5 +38,5 @@ Conscient de la nécessité d’avoir un standard qui réponde aux besoins du ca
 * Synthèses de la journée et des actions pour consolidation du standard SymCore2
 * Perspectives (ex. contribution à l'initiative "Comment des standards ouverts soutiennent les meilleures pratiques cartographiques" - ICA Commission SDI & Standards)
 
-# Inscription
-... framaforms ...
+# Inscription et contact
+Formulaire d'inscription : https://framaforms.org/journee-cartographie-standards-ogc-2024-vannes-1708683728
