@@ -1,5 +1,7 @@
 **Lieu : IUT DE VANNES - 8, rue Montaigne**
+
 **Date : 2 avril 2024**
+
 **Organisé par le LabSTICC/CNRS et le MEI/HEIG‐VD**
 
 # Intentions
@@ -10,25 +12,31 @@ Profitant de plusieurs événements OGC organisés en Europe en ce début d'ann�
 Conscient de la nécessité d’avoir un standard qui réponde aux besoins du cartographe et qui ne soit pas uniquement élaboré pour satisfaire des considérations techniques, les animateurs du SWG invitent à mettre sous la loupe les travaux en cours sur ce nouveau standard en relation avec la réalité des besoins et des usages. Cette journée s'adresse tant aux membres de la communauté des cartographes, de la geodataviz, aux utilisateurs d'outils cartographiques que développeurs de ces outils, pour présenter, discuter, débattre des apports et/ou des limites de ce nouveau standard et faire des propositions d’ajustement et d'évolution.
 
 # Programme de la journée
-9h30 Café, croissant d'accueil
-10h-11h -> Introduction
-- Historique, enjeux, présentation des principes SymCore et du modèle Basic vector styling
-- Calendrier et méthode de travail du SWG Styles and Symbology
-11h-12h -> travail en petits groupes autour d'un ensemble de cas d'utilisation
-Pourquoi ai-je besoin d'une cartographie intéropérable (les cas d'utilisation, ex. reproductible cartography) ? ...
-Quel problème/limite est-ce que je rencontre lorsque je tente de couvrir ce besoin ? Que manque-t-il ? ...
+**9h30 Café, croissant d'accueil**
 
-Repas du midi libre
+**10h-11h -> Introduction**
 
-14h - 16-30h -> Groupes de travail
-- Identification des cartes types : représentations avec données sources (pour la Map Gallery du standard)
-- Confrontation avec les capacités actuelles du standard en cours d'élaboration
-- Travaux sur les encodings et l'implémentation
-- Discussions et propositions sur les enjeux de cartrographic layout (légendes, élements d'une carte...)
+* Historique, enjeux, présentation des principes SymCore et du modèle Basic vector styling
+* Calendrier et méthode de travail du SWG Styles and Symbology
 
-16h30 - 17-00h -> Conclusion
-- Synthèses de la journée et des actions pour consolidation du standard SymCore2
-- Perspectives (ex. contribution à l'initiative "Comment des standards ouverts soutiennent les meilleures pratiques cartographiques" - ICA Commission SDI & Standards)
+**11h-12h -> travail en petits groupes autour d'un ensemble de cas d'utilisation**
+
+* Pourquoi ai-je besoin d'une cartographie intéropérable (les cas d'utilisation, ex. reproductible cartography) ? ...
+* Quel problème/limite est-ce que je rencontre lorsque je tente de couvrir ce besoin ? Que manque-t-il ? ...
+
+**Repas du midi libre**
+
+**14h - 16-30h -> Groupes de travail**
+
+* Identification des cartes types : représentations avec données sources (pour la Map Gallery du standard)
+* Confrontation avec les capacités actuelles du standard en cours d'élaboration
+* Travaux sur les encodings et l'implémentation
+* Discussions et propositions sur les enjeux de cartrographic layout (légendes, élements d'une carte...)
+
+**16h30 - 17-00h -> Conclusion**
+
+* Synthèses de la journée et des actions pour consolidation du standard SymCore2
+* Perspectives (ex. contribution à l'initiative "Comment des standards ouverts soutiennent les meilleures pratiques cartographiques" - ICA Commission SDI & Standards)
 
 # Inscription
 ... framaforms ...
