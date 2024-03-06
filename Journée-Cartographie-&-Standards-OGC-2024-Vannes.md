@@ -3,6 +3,7 @@
 **Date : 2 avril 2024**
 
 **Organisé par le LabSTICC/CNRS et le MEI/HEIG‐VD**
+
 _(English words at the bottom)_
 
 # Intentions
