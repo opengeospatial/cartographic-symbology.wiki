@@ -51,3 +51,18 @@ For over 15 years, the Open Geospatial Consortium has been working on methodolog
 Taking advantage of a number of recent OGC events organised in Europe and inspired by the OGC Code Sprint spirit, the Styles and Symbology SWG organisers are proposing a one-day workshop during the first week of April at the LAB-STICC Laboratory in Vannes (France).
 
 Aware of the need for a standard that meets the needs of cartographers and that is not developed solely to satisfy technical considerations, the SWG leaders are inviting participants to take a closer look at the work being done on this new standard in relation to concrete needs and uses. This day is aimed at members of the cartographic and geodataviz community, users of cartographic tools and developers of these tools, to present, discuss and debate the contributions and/or limitations of this new standard and make proposals for adjustments and developments.
+
+* 10h-11h -> Introduction
+ * History, challenges, presentation of SymCore principles and the Basic vector styling model
+ * SWG Styles and Symbology timetable and working method
+* 11am-12pm -> Work in small groups around a set of use cases
+ * Why do I need an interoperable cartography (use cases, e.g. reproducible cartography)? ...
+ * What problem/limit do I encounter when trying to cover this need? What is missing?
+* 14h - 16-30h -> Working groups
+ * Identification of typical maps: representations with source data (for the standard Map Gallery)
+ * Comparison with the current capabilities of the standard currently being developed
+ * Work on encodings and implementation
+ * Discussions and proposals on cartrographic layout issues (legends, map elements, etc.)
+* 16h30 - 17-00h -> Conclusion
+ * Summary of the day's work and actions to consolidate the SymCore2 standard
+ * Perspectives (e.g. contribution to the initiative "How open standards support best cartographic practice" - ICA SDI & Standards Commission)
