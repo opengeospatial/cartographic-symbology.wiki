@@ -43,7 +43,9 @@ Conscient de la nécessité d’avoir un standard qui réponde aux besoins du ca
 # Inscription et contact
 Formulaire d'inscription : https://framaforms.org/journee-cartographie-standards-ogc-2024-vannes-1708683728
 
-# Cartography and OGC Standards Day 2024 Vannes (FR)
+***
+
+# Cartography and OGC Standards Day 2024 Vannes (France)
 For over 15 years, the Open Geospatial Consortium has been working on methodological and technical issues to propose a new cartographic interoperability standard that is modular, extensible and neutral from a storage format (XML, JSON or CSS). This work is coordinated by the Standard Working Group (SWG) Style and Symbology Encoding and published in 2019 the [SymCore standard](https://docs.ogc.org/is/18-067r3/18-067r3.html) that finds its root in "_A redesign of OGC Symbology Encoding standard for sharing cartography_" ([peerj](https://peerj.com/articles/cs-143/)). An evolution of SymCore is now taking shape https://opengeospatial.github.io/ogcna-auto-review/18-067r4.html.
 
 Taking advantage of a number of recent OGC events organised in Europe and inspired by the OGC Code Sprint spirit, the Styles and Symbology SWG organisers are proposing a one-day workshop during the first week of April at the LAB-STICC Laboratory in Vannes (France).
