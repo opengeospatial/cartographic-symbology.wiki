@@ -53,8 +53,8 @@ Taking advantage of a number of recent OGC events organised in Europe and inspir
 Aware of the need for a standard that meets the needs of cartographers and that is not developed solely to satisfy technical considerations, the SWG leaders are inviting participants to take a closer look at the work being done on this new standard in relation to concrete needs and uses. This day is aimed at members of the cartographic and geodataviz community, users of cartographic tools and developers of these tools, to present, discuss and debate the contributions and/or limitations of this new standard and make proposals for adjustments and developments.
 
 * 10h-11h -> Introduction
- * History, challenges, presentation of SymCore principles and the Basic vector styling model
- * SWG Styles and Symbology timetable and working method
+  * History, challenges, presentation of SymCore principles and the Basic vector styling model
+  * SWG Styles and Symbology timetable and working method
 * 11am-12pm -> Work in small groups around a set of use cases
  * Why do I need an interoperable cartography (use cases, e.g. reproducible cartography)? ...
  * What problem/limit do I encounter when trying to cover this need? What is missing?
